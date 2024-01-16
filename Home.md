@@ -15,3 +15,6 @@ Contents:
 * [Plugins](https://github.com/ufmedia/dockpress/wiki/8.0-Plugins)
 * [Testing & Standards](https://github.com/ufmedia/dockpress/wiki/9.0-Testing-&-Standards)
 * [Further Reading](https://github.com/ufmedia/dockpress/wiki/99-Further-Reading)
+
+## Something Missing
+This is an ever evolving project, if you feel something is missing open an issue and I'll take a look.
