@@ -1,1 +1,1 @@
-Dockpress
+DockPress - A complete WordPress development environment
