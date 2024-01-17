@@ -8,15 +8,16 @@ Installation is straightforward and you should be up and running in the time it 
 
 Contents:
 
-* [Pre-Installation Setup](https://github.com/ufmedia/dockpress/wiki/2.0-Pre%E2%80%90installation)
-* [Installation](https://github.com/ufmedia/dockpress/wiki/3.0-Installation)
-* [Database Configuration](https://github.com/ufmedia/dockpress/wiki/4.0-Database-Configuration)
-* [PhpMyAdmin](https://github.com/ufmedia/dockpress/wiki/5.0-PhpMyAdmin)
-* [WordPress](https://github.com/ufmedia/dockpress/wiki/6.0-WordPress)
-* [Themes](https://github.com/ufmedia/dockpress/wiki/7.0-Theme)
-* [Plugins](https://github.com/ufmedia/dockpress/wiki/8.0-Plugins)
-* [Testing & Standards](https://github.com/ufmedia/dockpress/wiki/9.0-Testing-&-Standards)
-* [Further Reading](https://github.com/ufmedia/dockpress/wiki/99-Further-Reading)
+* [Pre-Installation Setup](https://github.com/ufmedia/DockPress/wiki/1.0-Pre%E2%80%90installation)
+* [Installation](https://github.com/ufmedia/DockPress/wiki/1.1-Installation)
+* [Database Configuration](https://github.com/ufmedia/DockPress/wiki/1.2-Database-Configuration)
+* [PhpMyAdmin](https://github.com/ufmedia/DockPress/wiki/1.3-PhpMyAdmin)
+* [WordPress](https://github.com/ufmedia/DockPress/wiki/2.0-WordPress)
+* [Theme](https://github.com/ufmedia/DockPress/wiki/2.1-Theme)
+* [Plugins](https://github.com/ufmedia/DockPress/wiki/2.2-Plugins)
+* [Testing & Standards](https://github.com/ufmedia/DockPress/wiki/3.0-Testing-&-Standards)
+* [Deployment](https://github.com/ufmedia/DockPress/wiki/3.1-Deployment)
+* [Further Reading](https://github.com/ufmedia/DockPress/wiki/4.0-Further-Reading)
 
 ## Something Missing or Having Issues
 This is an ever evolving project, if you feel something is missing or you're having issues on your platform, jump over to the [discussions](https://github.com/ufmedia/dockpress/discussions) section and let me know.
