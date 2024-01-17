@@ -1,1 +1,0 @@
-<img src="https://github.com/ufmedia/dockpress/blob/main/local/dockpress.png" align="center" height="200" width="200" >
