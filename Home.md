@@ -1,3 +1,5 @@
+<img src="https://github.com/ufmedia/dockpress/blob/main/local/dockpress.png" align="center" height="200" width="200" >
+
 ## Welcome to the DockPress Wiki!
 
 DockPress is a complete Docker Compose local development environment tailored for WordPress. This wiki serves as a guide to help you set up and use DockPress efficiently.
