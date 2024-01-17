@@ -1,4 +1,4 @@
-## Welcome to DockPress Wiki!
+## Welcome to the DockPress Wiki!
 
 DockPress is a complete Docker Compose local development environment tailored for WordPress. This wiki serves as a guide to help you set up and use DockPress efficiently.
 
