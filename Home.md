@@ -6,7 +6,7 @@ DockPress is a complete Docker Compose local development environment tailored fo
 
 The purpose of the project is to encourage a more standardised way of developing WordPress websites, while remaining flexible and developer friendly. This is particularly relevant where multiple developers are building many sites - a common structure and approach shared reduces onboarding time and helps developers pick up and navigate existing projects. 
 
-Installation is straightforward and you should be up and running in the time it takes for the images to download - use that time to skim through this Wiki as there are several built in tools to make your life easier during development, such as Xdebug, development specific plugins, VS Code setting examples and so on.
+Installation is straightforward and you should be up and running in the time it takes for the images to download - use that time to skim through this Wiki, as there are several built in tools to make your life easier during development, such as Xdebug, development specific plugins, VS Code setting examples and so on.
 
 Contents:
 
