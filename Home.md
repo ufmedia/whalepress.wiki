@@ -21,5 +21,5 @@ Contents:
 * [Deployment](https://github.com/ufmedia/DockPress/wiki/3.1-Deployment)
 * [Further Reading](https://github.com/ufmedia/DockPress/wiki/4.0-Further-Reading)
 
-## Something Missing or Having Issues
+## Something Missing / Having Issues
 This is an ever evolving project, if you feel something is missing or you're having issues on your platform, jump over to the [discussions](https://github.com/ufmedia/dockpress/discussions) tab and let me know.
