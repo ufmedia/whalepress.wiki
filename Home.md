@@ -1,4 +1,4 @@
-<img src="https://github.com/ufmedia/dockpress/blob/main/local/dockpress.png" align="center" height="534" width="643" >
+<img src="https://github.com/ufmedia/dockpress/blob/main/local/dockpress.png" align="center" height="332" width="400" >
 
 ## Welcome to the DockPress Wiki!
 
