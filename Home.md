@@ -2,7 +2,7 @@
 
 ## Welcome to the DokPress Wiki!
 
-DokPress is a complete Docker Compose local development environment tailored for WordPress. This wiki serves as a guide to help you set up and use DokPress efficiently.
+DokPress is a complete (yet easily hackable) Docker Compose based local development environment tailored for WordPress. This wiki serves as a guide to help you set up and use DokPress efficiently.
 
 The purpose of the project is to encourage a more standardised way of developing WordPress websites, while remaining flexible and developer friendly. This is particularly relevant where multiple developers are building many sites - a common structure and approach reduces onboarding time and helps developers pick up and navigate existing projects. 
 
