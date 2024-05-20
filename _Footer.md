@@ -1,1 +1,1 @@
-DokPress - A complete WordPress development environment.
+WhalePress - A complete WordPress development environment.
