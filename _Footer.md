@@ -1,1 +1,0 @@
-WhalePress - A complete WordPress development environment.
